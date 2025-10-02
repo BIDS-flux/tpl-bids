@@ -1,5 +1,0 @@
-include:
-  - project: "$NI_DATAOPS_GITLAB_ROOT/ci-pipelines"
-    ref: $CI_PIPELINES_BRANCH
-    file:
-      - 'ci-pipelines/bids/bids_repo.yml'

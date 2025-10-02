@@ -1,5 +1,5 @@
-[submodule "sourcedata/dicoms"]
-	path = sourcedata/dicoms
-	url = ../sourcedata/dicoms/study.git
-	datalad-id = 1e1c29a6-9b2d-4b64-a651-fc646037a38b
-	datalad-url = https://gitlab.unf-montreal.ca/charest/nsd1000/sourcedata/dicoms/study.git
+[submodule "repronim/containers"]
+	path = containers
+	url = https://github.com/ReproNim/containers.git
+	datalad-id = b02e63c2-62c1-11e9-82b0-52540040489c
+	datalad-url = https://github.com/ReproNim/containers.git
