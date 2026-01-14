@@ -1,0 +1,16 @@
+[datalad "containers.heudiconv"]
+	image = containers/images/nipy/nipy-heudiconv--1.3.4.sif
+	sourcedata = ['sourcedata/dicoms']
+	cmdexec = {img_dspath}/containers/scripts/singularity_cmd run {img} {cmd}
+[datalad "containers.spec2nii"]
+        image = containers/images/bids/bids-spec2nii--1.0.0.sif
+        sourcedata = ['sourcedata/mri_raw']
+        cmdexec = {img_dspath}/containers/scripts/singularity_cmd run {img} {cmd}
+[datalad "containers.phys2bids"]
+        image = containers/images/bids/bids-phys2bids--1.0.0.sif
+        sourcedata = ['sourcedata/physio']
+        cmdexec = {img_dspath}/containers/scripts/singularity_cmd run {img} {cmd}
+[datalad "containers.skullduggery"]
+        image = containers/images/bids/bids-skullduggery--1.0.0.sif
+        sourcedata = ['./']
+        cmdexec = {img_dspath}/containers/scripts/singularity_cmd run {img} {cmd}
